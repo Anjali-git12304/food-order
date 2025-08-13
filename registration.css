@@ -1,0 +1,45 @@
+body{
+    background-image: url(img.jpg);
+    background-repeat: no-repeat;
+    background-size: 1500px 1000px;
+}
+form{
+    border: solid 1px white;
+    width: 480px;
+    margin-left: 20px;
+    padding-left: 50px;
+}
+h1{
+    text-align: center;
+    font-size: 50px;
+    color: #00ffff;
+}
+label{
+    font-size: 25px;
+    font-weight: bold;
+    color: aqua;
+
+}
+input{
+    height: 30px;
+    width: 200px;
+    border-radius: 30px;
+    margin-bottom: 10px;
+}
+button{
+    height: 50px;
+    width: 150px;
+    background-color: #1e93d2;
+    border-radius: 20px;
+    font-size: 20px;
+    font-weight: 100px;
+
+}
+button:hover{
+    background-color: aquamarine;
+}
+p{
+    color: aquamarine;
+    font-size: 20px;
+    font-weight: 100px;
+}

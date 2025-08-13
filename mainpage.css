@@ -1,0 +1,55 @@
+*{
+    margin: 0px;
+    padding: opx;
+}
+.obox{
+    border: solid 1px;
+    height: 550px;
+    background-image: url(image3.jpg);
+    background-repeat: no-repeat;
+    background-size:1500px 840px;
+}
+#in1{
+    border:solid 1px hidden;
+    height: 50px;
+    float: left;
+}
+#in2{
+    border: solid 1px hidden;
+    height: 500px;
+}
+ul li{
+    border: solid 1px hidden;
+    height: 50px;
+    width: 160px;
+    float: left;
+    text-align: center;
+    line-height: 50px;
+    border-radius: 20px;
+}
+ul{
+    list-style: none;
+}
+ul li a{
+    
+    color: aqua;
+    font-size: 22px;
+    text-decoration: none;
+    font-weight: bold;
+}
+ul li:hover{
+    background-color: aquamarine;
+}
+h1{
+    color: black;
+    text-align: center;
+    font-size: 60px;
+    font-weight: bold;
+    margin-top: 150px;
+}
+p{
+    text-align: center;
+    color: black;
+    font-size: 20px;
+    font-weight: 100px;
+}

@@ -1,0 +1,36 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+
+
+body{
+    background-image: url(image4.jpg);
+    background-repeat: no-repeat;
+    background-size:1500px 840px;
+}
+h1{
+    text-align: center;
+    color: cornflowerblue;
+    font-size: 60px;
+}
+#text1{
+    margin: 100px;
+}
+button{
+    height: 50px;
+    width: 150px;
+    font-size: 30px;
+    background-color: hotpink;
+    border-radius: 10px;
+    font-weight: bold;
+}
+button a{
+    color: antiquewhite;
+    text-decoration: none;
+}
+#bt1{
+    margin-left: 550px;
+    margin-right: 50px;
+}
